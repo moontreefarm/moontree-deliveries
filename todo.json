@@ -1,39 +1,273 @@
-﻿{
-  "updated": "2026-10-19",
+{
+  "updated": "2026-12-01",
   "items": [
-    { "id": "mtme-repeat-posts", "project": "MTME", "added": "2026-09-26", "text": "36 scheduled posts are only 4 different posts - Grand Testimony repeats one 11 times to February, Herbie two of them 9 and 10 times, Teen Tab one 6 times. Decide: thin them out or let them run", "link": "https://moontreefarm.com/owner/" },
-    { "id": "mtf-myaccount-page", "project": "Farm", "added": "2026-09-26", "text": "WooCommerce - Settings - Advanced: change My account page to Account, then re-save Permalinks. Password reset is broken until this is done", "link": "https://moontreefarm.com/wp-admin/admin.php?page=wc-settings&tab=advanced" },
-    { "id": "mtf-content-monday", "project": "Farm", "added": "2026-09-26", "text": "Content Monday: paste the snippet update, send yourself a test, then switch it on", "link": "https://moontreefarm.com/wp-admin/admin.php?page=mtf-content-monday" },
-    { "id": "mtme-fb-insights", "project": "MTME", "added": "2026-09-26", "text": "Decide: add read_insights and pages_read_user_content to the Facebook token so post performance stops reading zero - then the Director gets a How posts are doing panel", "link": "" },
-    { "id": "mtf-archived-lessons", "project": "Farm", "added": "2026-09-12", "text": "Decide: delete the 26 archived first-draft lessons? Until then the module list reads 15 of 21", "link": "" },
-    { "id": "mtf-lab-audience", "project": "Farm", "added": "2026-09-12", "text": "Decide: who is the Lab for - homeschool families, adults, or both? Changes the nine adult-only flags", "link": "https://moontreefarm.com/academy/?school=lab" },
-    { "id": "mtf-erin-lye", "project": "Farm", "added": "2026-09-12", "text": "Erin: check the soap recipe lye weight on soapcalc.net and read the soap and sourdough resource sheets", "link": "https://soapcalc.net/calc/soapcalcwp.asp" },
-    { "id": "mtf-tdt-sept", "project": "Farm", "added": "2026-10-19", "text": "File the Clay County tourist tax return for September - due October 20. The figures are worked out and waiting in the session; one booking, twelve nights, nothing exempt", "link": "" },
-    { "id": "mtf-audience-sent-fix", "project": "Farm", "added": "2026-10-19", "text": "Paste three snippets in order - Audience Core, Audience Panel, To Do. A sent broadcast never closed its draft, so the list kept asking for an email that had already gone out", "link": "https://moontreefarm.com/wp-admin/admin.php?page=snippets" },
-    { "id": "mtf-square-ledger", "project": "Farm", "added": "2026-10-19", "text": "Decide: build the Square ledger so market sales reach the site. Today the owner dashboard only sees WooCommerce, the smallest of the three income streams. Needs one read-only Square token from you", "link": "https://moontreefarm.com/owner/" },
-    { "id": "mtme-post180-copy", "project": "MTME", "added": "2026-10-19", "text": "Post 180 (skincare) uses a phrase that is off the vocabulary - edit it before approving", "link": "https://moontreefarm.com/owner/" },
-    { "id": "mtf-square-giftcard", "project": "Farm", "added": "2026-09-17", "text": "Decide: retire the Square gift card product now that the printed cards exist", "link": "https://moontreefarm.com/wp-admin/post.php?post=971&action=edit" },
-    { "id": "mtf-gift-test", "project": "Farm", "added": "2026-09-17", "text": "Print a batch of two gift cards, activate one by scanning it, and buy something with it", "link": "https://moontreefarm.com/owner/#mtf-gift" },
-    { "id": "abp-session-list", "project": "Art Biz", "added": "2026-09-18", "text": "Confirm the real intro-session list, dates and times with Dan, Susan and Debra - the flyer dates are placeholders and the site waits on this", "link": "https://artbizproject.com/wp-admin/tools.php?page=abp-intro-sessions" },
-    { "id": "abp-team-photo", "project": "Art Biz", "added": "2026-09-18", "text": "Chase the head-and-shoulders photos from the six named on page 10 of the Program Overview - due before the next meeting; compose the group shot once they are in", "link": "" },
-    { "id": "abp-brief-matthew", "project": "Art Biz", "added": "2026-09-18", "text": "Send Matthew the structure brief for the JV agreement, plus the franchise-law questions from August", "link": "" },
-    { "id": "abp-seat-test", "project": "Art Biz", "added": "2026-09-18", "text": "Buy a $1 test seat in a workshop - proves checkout, fulfillment, the attendee emails and the revenue ledger end to end", "link": "https://artbizproject.com/workshop-series/" },
-    { "id": "abp-output-engine", "project": "Art Biz", "added": "2026-09-18", "text": "Decide: green-light the Portfolio Suite generator (AI-written, regenerate on changed entries) - the last unbuilt thing a paying customer sees", "link": "" },
-    { "id": "abp-nudge-emails", "project": "Art Biz", "added": "2026-09-18", "text": "Decide: switch on the three student nudge emails (begin, idle, area done) in Tools - Email Library, or leave them off", "link": "https://artbizproject.com/wp-admin/tools.php?page=abp-email-library" },
-    { "id": "abp-applications", "project": "Art Biz", "added": "2026-09-18", "text": "Decide when instructor and franchise applications open - both forms show a hold notice until then", "link": "https://artbizproject.com/workshop-series/?tab=instructor" },
-    { "id": "abp-piece-log", "project": "Art Biz", "added": "2026-09-18", "text": "Jeremy build notebook: after the Sept 20 call, stand-alone product favored; three structures offered (free build + license to him, build at cost + he buys license, or 50/50 with reuse for other niches). Waiting on Jeremy to choose; he needs business development first", "link": "" },
-    { "id": "abp-manual-read", "project": "Art Biz", "added": "2026-09-19", "text": "Read Draft 4 of the Certified Instructor Manual (438 pages) - all twelve chapters now in one form, front matter, workshop maps at four hours, glossary. Say which chapters to change and whether the CORE/WORKBOOK split per chapter is the right one", "link": "" },
-    { "id": "abp-manual-credits", "project": "Art Biz", "added": "2026-09-19", "text": "George Farrah and Oren Helbok are credited as Founding Certified Trainers in the manual - chase a yes or take them off before it goes wider", "link": "" },
-    { "id": "lrk-telnyx-setup", "project": "Lake Region Kiwanis", "added": "2026-09-18", "text": "Texting: open the club's Telnyx account, buy one local number, complete 10DLC brand and campaign registration, then hand over the four keys for wp-config.php", "link": "https://telnyx.com/" },
-    { "id": "lrk-sms-consent", "project": "Lake Region Kiwanis", "added": "2026-09-18", "text": "Texting consent: print the sign-up sheet from Lake Region > Roster, pass it round a meeting, type the lines in and upload the scan - nobody can be texted until members say yes", "link": "https://darkcyan-trout-579700.hostingersite.com/wp-admin/admin.php?page=lrk-roster" },
-    { "id": "lrk-golf-details", "project": "Lake Region Kiwanis", "added": "2026-09-18", "text": "Golf tournament: give me the real date, course and entry price - the product on the Events page is a placeholder and the old site says the tournament is real", "link": "https://darkcyan-trout-579700.hostingersite.com/wp-admin/edit.php?post_type=product" },
-    { "id": "lrk-admin-lockout", "project": "Lake Region Kiwanis", "added": "2026-09-18", "text": "Give the go to lock officers and the treasurer out of wp-admin - The Office on the front end becomes their only door", "link": "" },
-    { "id": "gt-info-inbox", "project": "Grand Testimony", "added": "2026-09-18", "text": "Make sure someone reads info@grandtestimony.com - the Gift-Giver's Guide tells buyers to reply to their receipt for help, and all site mail goes out from that address", "link": "" },
-    { "id": "gt-gazette-email", "project": "Grand Testimony", "added": "2026-09-18", "text": "Decide: rewrite the 50%-off campaign email - its first line is a legal disclaimer, and 0 of 23 Gazette signups went on to make an account", "link": "" },
-    { "id": "gt-guide-page-links", "project": "Grand Testimony", "added": "2026-09-18", "text": "Decide: put the Gift-Giver's Guide link beside Give Someone Their Story for $5 on the home and Legacy Book pages - page editor, /?gt_guide=giver", "link": "https://grandtestimony.com/wp-admin/edit.php?post_type=page" },
-    { "id": "gt-first-load-error", "project": "Grand Testimony", "added": "2026-09-18", "text": "Next time grandtestimony.com fails on the first try at home, note the ERR_ code at the bottom of the page and tell Claude - the site is fast from the server, so it is the path from your house", "link": "" },
-    { "id": "gt-demo-reset", "project": "Grand Testimony", "added": "2026-09-18", "text": "Decide: build a demo reset? Today a visitor cannot restart the demo walkthrough without clearing their browser storage", "link": "https://demo.grandtestimony.com/" },
-    { "id": "gt-patchstack", "project": "Grand Testimony", "added": "2026-09-18", "text": "Decide: start the Patchstack security trial that was deferred, or drop it", "link": "" },
-    { "id": "lrk-foundation-decisions", "project": "Lake Region Kiwanis", "added": "2026-09-20", "text": "Foundation (501c3): confirm the three initial directors (recommend Keith, Patricia, Dustin), the registered agent with a Florida street address (recommend Dustin), and Oct-Sep fiscal year - then I draft the Sunbiz articles, bylaws and Form 1023-EZ", "link": "" }
+    {
+      "id": "mtme-repeat-posts",
+      "project": "MTME",
+      "added": "2026-09-26",
+      "text": "36 scheduled posts are only 4 different posts - Grand Testimony repeats one 11 times to February, Herbie two of them 9 and 10 times, Teen Tab one 6 times. Decide: thin them out or let them run",
+      "link": "https://moontreefarm.com/owner/"
+    },
+    {
+      "id": "mtf-myaccount-page",
+      "project": "Farm",
+      "added": "2026-09-26",
+      "text": "WooCommerce - Settings - Advanced: change My account page to Account, then re-save Permalinks. Password reset is broken until this is done",
+      "link": "https://moontreefarm.com/wp-admin/admin.php?page=wc-settings&tab=advanced"
+    },
+    {
+      "id": "mtf-content-monday",
+      "project": "Farm",
+      "added": "2026-09-26",
+      "text": "Content Monday: paste the snippet update, send yourself a test, then switch it on",
+      "link": "https://moontreefarm.com/wp-admin/admin.php?page=mtf-content-monday"
+    },
+    {
+      "id": "mtme-fb-insights",
+      "project": "MTME",
+      "added": "2026-09-26",
+      "text": "Decide: add read_insights and pages_read_user_content to the Facebook token so post performance stops reading zero - then the Director gets a How posts are doing panel",
+      "link": ""
+    },
+    {
+      "id": "mtf-archived-lessons",
+      "project": "Farm",
+      "added": "2026-09-12",
+      "text": "Decide: delete the 26 archived first-draft lessons? Until then the module list reads 15 of 21",
+      "link": ""
+    },
+    {
+      "id": "mtf-lab-audience",
+      "project": "Farm",
+      "added": "2026-09-12",
+      "text": "Decide: who is the Lab for - homeschool families, adults, or both? Changes the nine adult-only flags",
+      "link": "https://moontreefarm.com/academy/?school=lab"
+    },
+    {
+      "id": "mtf-erin-lye",
+      "project": "Farm",
+      "added": "2026-09-12",
+      "text": "Erin: check the soap recipe lye weight on soapcalc.net and read the soap and sourdough resource sheets",
+      "link": "https://soapcalc.net/calc/soapcalcwp.asp"
+    },
+    {
+      "id": "mtf-tdt-sept",
+      "project": "Farm",
+      "added": "2026-10-19",
+      "text": "File the Clay County tourist tax return for September - due October 20. The figures are worked out and waiting in the session; one booking, twelve nights, nothing exempt",
+      "link": ""
+    },
+    {
+      "id": "mtf-audience-sent-fix",
+      "project": "Farm",
+      "added": "2026-10-19",
+      "text": "Paste three snippets in order - Audience Core, Audience Panel, To Do. A sent broadcast never closed its draft, so the list kept asking for an email that had already gone out",
+      "link": "https://moontreefarm.com/wp-admin/admin.php?page=snippets"
+    },
+    {
+      "id": "mtf-square-ledger",
+      "project": "Farm",
+      "added": "2026-10-19",
+      "text": "Decide: build the Square ledger so market sales reach the site. Today the owner dashboard only sees WooCommerce, the smallest of the three income streams. Needs one read-only Square token from you",
+      "link": "https://moontreefarm.com/owner/"
+    },
+    {
+      "id": "mtme-post180-copy",
+      "project": "MTME",
+      "added": "2026-10-19",
+      "text": "Post 180 (skincare) uses a phrase that is off the vocabulary - edit it before approving",
+      "link": "https://moontreefarm.com/owner/"
+    },
+    {
+      "id": "mtf-square-giftcard",
+      "project": "Farm",
+      "added": "2026-09-17",
+      "text": "Decide: retire the Square gift card product now that the printed cards exist",
+      "link": "https://moontreefarm.com/wp-admin/post.php?post=971&action=edit"
+    },
+    {
+      "id": "mtf-gift-test",
+      "project": "Farm",
+      "added": "2026-09-17",
+      "text": "Print a batch of two gift cards, activate one by scanning it, and buy something with it",
+      "link": "https://moontreefarm.com/owner/#mtf-gift"
+    },
+    {
+      "id": "abp-session-list",
+      "project": "Art Biz",
+      "added": "2026-09-18",
+      "text": "Confirm the real intro-session list, dates and times with Dan, Susan and Debra - the flyer dates are placeholders and the site waits on this",
+      "link": "https://artbizproject.com/wp-admin/tools.php?page=abp-intro-sessions"
+    },
+    {
+      "id": "abp-team-photo",
+      "project": "Art Biz",
+      "added": "2026-09-18",
+      "text": "Chase the head-and-shoulders photos from the six named on page 10 of the Program Overview - due before the next meeting; compose the group shot once they are in",
+      "link": ""
+    },
+    {
+      "id": "abp-brief-matthew",
+      "project": "Art Biz",
+      "added": "2026-09-18",
+      "text": "Send Matthew the structure brief for the JV agreement, plus the franchise-law questions from August",
+      "link": ""
+    },
+    {
+      "id": "abp-seat-test",
+      "project": "Art Biz",
+      "added": "2026-09-18",
+      "text": "Buy a $1 test seat in a workshop - proves checkout, fulfillment, the attendee emails and the revenue ledger end to end",
+      "link": "https://artbizproject.com/workshop-series/"
+    },
+    {
+      "id": "abp-output-engine",
+      "project": "Art Biz",
+      "added": "2026-09-18",
+      "text": "Decide: green-light the Portfolio Suite generator (AI-written, regenerate on changed entries) - the last unbuilt thing a paying customer sees",
+      "link": ""
+    },
+    {
+      "id": "abp-nudge-emails",
+      "project": "Art Biz",
+      "added": "2026-09-18",
+      "text": "Decide: switch on the three student nudge emails (begin, idle, area done) in Tools - Email Library, or leave them off",
+      "link": "https://artbizproject.com/wp-admin/tools.php?page=abp-email-library"
+    },
+    {
+      "id": "abp-applications",
+      "project": "Art Biz",
+      "added": "2026-09-18",
+      "text": "Decide when instructor and franchise applications open - both forms show a hold notice until then",
+      "link": "https://artbizproject.com/workshop-series/?tab=instructor"
+    },
+    {
+      "id": "abp-piece-log",
+      "project": "Art Biz",
+      "added": "2026-09-18",
+      "text": "Jeremy build notebook: after the Sept 20 call, stand-alone product favored; three structures offered (free build + license to him, build at cost + he buys license, or 50/50 with reuse for other niches). Waiting on Jeremy to choose; he needs business development first",
+      "link": ""
+    },
+    {
+      "id": "abp-manual-read",
+      "project": "Art Biz",
+      "added": "2026-09-19",
+      "text": "Read Draft 4 of the Certified Instructor Manual (438 pages) - all twelve chapters now in one form, front matter, workshop maps at four hours, glossary. Say which chapters to change and whether the CORE/WORKBOOK split per chapter is the right one",
+      "link": ""
+    },
+    {
+      "id": "abp-manual-credits",
+      "project": "Art Biz",
+      "added": "2026-09-19",
+      "text": "George Farrah and Oren Helbok are credited as Founding Certified Trainers in the manual - chase a yes or take them off before it goes wider",
+      "link": ""
+    },
+    {
+      "id": "lrk-telnyx-setup",
+      "project": "Lake Region Kiwanis",
+      "added": "2026-09-18",
+      "text": "Texting: open the club's Telnyx account, buy one local number, complete 10DLC brand and campaign registration, then hand over the four keys for wp-config.php",
+      "link": "https://telnyx.com/"
+    },
+    {
+      "id": "lrk-sms-consent",
+      "project": "Lake Region Kiwanis",
+      "added": "2026-09-18",
+      "text": "Texting consent: print the sign-up sheet from Lake Region > Roster, pass it round a meeting, type the lines in and upload the scan - nobody can be texted until members say yes",
+      "link": "https://darkcyan-trout-579700.hostingersite.com/wp-admin/admin.php?page=lrk-roster"
+    },
+    {
+      "id": "lrk-golf-details",
+      "project": "Lake Region Kiwanis",
+      "added": "2026-09-18",
+      "text": "Golf tournament: give me the real date, course and entry price - the product on the Events page is a placeholder and the old site says the tournament is real",
+      "link": "https://darkcyan-trout-579700.hostingersite.com/wp-admin/edit.php?post_type=product"
+    },
+    {
+      "id": "lrk-admin-lockout",
+      "project": "Lake Region Kiwanis",
+      "added": "2026-09-18",
+      "text": "Give the go to lock officers and the treasurer out of wp-admin - The Office on the front end becomes their only door",
+      "link": ""
+    },
+    {
+      "id": "gt-info-inbox",
+      "project": "Grand Testimony",
+      "added": "2026-09-18",
+      "text": "Make sure someone reads info@grandtestimony.com - the Gift-Giver's Guide tells buyers to reply to their receipt for help, and all site mail goes out from that address",
+      "link": ""
+    },
+    {
+      "id": "gt-gazette-email",
+      "project": "Grand Testimony",
+      "added": "2026-09-18",
+      "text": "Decide: rewrite the 50%-off campaign email - its first line is a legal disclaimer, and 0 of 23 Gazette signups went on to make an account",
+      "link": ""
+    },
+    {
+      "id": "gt-guide-page-links",
+      "project": "Grand Testimony",
+      "added": "2026-09-18",
+      "text": "Decide: put the Gift-Giver's Guide link beside Give Someone Their Story for $5 on the home and Legacy Book pages - page editor, /?gt_guide=giver",
+      "link": "https://grandtestimony.com/wp-admin/edit.php?post_type=page"
+    },
+    {
+      "id": "gt-first-load-error",
+      "project": "Grand Testimony",
+      "added": "2026-09-18",
+      "text": "Next time grandtestimony.com fails on the first try at home, note the ERR_ code at the bottom of the page and tell Claude - the site is fast from the server, so it is the path from your house",
+      "link": ""
+    },
+    {
+      "id": "gt-demo-reset",
+      "project": "Grand Testimony",
+      "added": "2026-09-18",
+      "text": "Decide: build a demo reset? Today a visitor cannot restart the demo walkthrough without clearing their browser storage",
+      "link": "https://demo.grandtestimony.com/"
+    },
+    {
+      "id": "gt-patchstack",
+      "project": "Grand Testimony",
+      "added": "2026-09-18",
+      "text": "Decide: start the Patchstack security trial that was deferred, or drop it",
+      "link": ""
+    },
+    {
+      "id": "lrk-foundation-decisions",
+      "project": "Lake Region Kiwanis",
+      "added": "2026-09-20",
+      "text": "Foundation (501c3): confirm the three initial directors (recommend Keith, Patricia, Dustin), the registered agent with a Florida street address (recommend Dustin), and Oct-Sep fiscal year - then I draft the Sunbiz articles, bylaws and Form 1023-EZ",
+      "link": ""
+    },
+    {
+      "id": "mtf-snippets-menu-cart-dash",
+      "project": "Farm",
+      "text": "Paste three snippets in order - Menu Labels (252, fixes the Marketing row landing below Herbie), Mobile Cart Bar (Add new), Product Dashboard Core (162, adds draft/publish). Then deactivate MTF Tech Menu Note (226)."
+    },
+    {
+      "id": "mtf-winter-bundle-category",
+      "project": "Farm",
+      "text": "Winter Bundle product: untick Holidays & Special Events so the page stops saying 'per person' and 'About This Experience'. Then set Settings - General - Featured Event URL to the Winter Bundle."
+    },
+    {
+      "id": "mtf-soap-farm-scenes-redo",
+      "project": "Farm",
+      "text": "The nine soap-on-a-farm-table pictures cannot be used - the pasture and the goats in them are invented. Ask Codex to redo them on real farm photographs, or with no animals at all."
+    },
+    {
+      "id": "mtme-187-188-duplicate",
+      "project": "MTME",
+      "text": "Posts 187 and 188 are the same post twice. Drop one. The surviving one uses a phrase that is off the vocabulary - edit it before approving."
+    },
+    {
+      "id": "mtme-186-copy",
+      "project": "MTME",
+      "text": "Post 186 opens 'When the a business partner helping artists' - fix the sentence before approving."
+    },
+    {
+      "id": "mtf-bee-minty-price",
+      "project": "Farm",
+      "text": "Bee Minty is still priced at $4 - check it against the rest of the soap before the next sale runs."
+    }
   ]
 }
