@@ -2,6 +2,27 @@
   "updated": "2026-12-01",
   "items": [
     {
+      "id": "mnv-site-off-duration",
+      "project": "MyNextVote",
+      "added": "2026-12-01",
+      "text": "The public site has been off since Nov 4 with a 503 holding your search rankings. That protection lasts days, not months - decide whether it comes back on, and if it stays off much longer the paused page needs rewriting",
+      "link": "https://mynextvote.com/admin/settings.php"
+    },
+    {
+      "id": "mnv-prize-cycle-open",
+      "project": "MyNextVote",
+      "added": "2026-12-01",
+      "text": "Tell me whether a prize cycle was open when the site went dark - if creators were mid-competition they have been stranded with no notice and the Terms say nothing about it",
+      "link": "https://mynextvote.com/admin/prize_cycles.php"
+    },
+    {
+      "id": "mnv-leaderboard-paste",
+      "project": "MyNextVote",
+      "added": "2026-12-01",
+      "text": "leaderboard.php was corrected in October and never pasted to the server - the prize wording and the All Time vote count are both still wrong on the live page",
+      "link": ""
+    },
+    {
       "id": "mtme-repeat-posts",
       "project": "MTME",
       "added": "2026-09-26",
